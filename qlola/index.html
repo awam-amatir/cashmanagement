@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kirim SMS</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f4f4f4;
+    }
+
+    .btn-sms {
+      background-color: #34A853;
+      color: white;
+      padding: 18px 32px;
+      font-size: 18px;
+      font-weight: bold;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(52, 168, 83, 0.4);
+      transition: all 0.3s;
+    }
+
+    .btn-sms:hover {
+      background-color: #2e8f4a;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="kirimSMS()" class="btn-sms">
+    📩 Kirim SMS REG MTOKEN
+  </button>
+
+  <script>
+    function kirimSMS() {
+      const nomor = "83373";
+      const pesan = "REG MTOKEN IBBDGIL870ON32I3H53YNKXLL77MZH56PZEBX7YHYOBABNDL4QROFB6C3A3OTXXHODLOUAKSTABMZTUTOR6E6YLA5S";
+      
+      const url = `sms:${nomor}?body=${encodeURIComponent(pesan)}`;
+      window.location.href = url;
+    }
+  </script>
+
+</body>
+</html>
